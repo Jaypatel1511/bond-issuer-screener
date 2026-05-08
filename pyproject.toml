@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bond-issuer-screener"
+version = "0.1.0"
+description = "CDFI Bond Guarantee Program eligibility screener — net asset, lending volume, portfolio quality thresholds, and bond issuance feasibility analysis"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jay Patel", email = "thejaypatel1511@gmail.com" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Jaypatel1511/bond-issuer-screener"
+Repository = "https://github.com/Jaypatel1511/bond-issuer-screener"
